@@ -1,0 +1,10 @@
+*.log
+*.backup
+*.zip
+*.pdf
+.env*
+/Сдача 30 декабря/
+/sources/
+/preview_check.png
+/База данных/keys_live.csv
+/База данных/test_schema.txt
